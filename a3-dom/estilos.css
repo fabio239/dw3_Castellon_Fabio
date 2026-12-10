@@ -1,0 +1,28 @@
+﻿* { box-sizing: border-box; }
+body { margin: 0; background: #f3f2ec; color: #182b25; font: 16px/1.45 "Segoe UI", sans-serif; }
+.marco { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+header { background: #173c31; color: #fffef2; padding: 36px 0; border-bottom: 5px solid #c7da7d; }
+header p { color: #d9eb9d; margin: 0; font-weight: 700; font-size: .75rem; letter-spacing: .16em; }
+h1 { font: 500 clamp(2.3rem, 6vw, 4rem)/1.1 Georgia, serif; margin: 10px 0 0; }
+main { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 28px; padding-block: 32px; align-items: start; }
+h2 { margin: 0 0 16px; font: 500 2rem Georgia, serif; }
+label { display: block; font-size: .9rem; font-weight: 650; }
+input:not([type=checkbox]) { display: block; width: 100%; margin: 6px 0 15px; border: 1px solid #aab7aa; border-radius: 9px; padding: 10px 12px; font: inherit; background: #fff; color: inherit; }
+#resultados { color: #4a6056; font-size: .9rem; }
+#tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(160px, 100%), 1fr)); gap: 12px; }
+article, .panel { background: #fffefa; border: 1px solid #d5dcd0; border-radius: 14px; }
+article { padding: 15px; overflow-wrap: anywhere; }
+article h3 { margin: 10px 0 4px; font-size: 1.05rem; }
+article p { margin: 0; font-size: .88rem; color: #4a6056; }
+.etiqueta { display: inline-block; border-radius: 20px; padding: 3px 9px; background: #eeeae0; font-size: .72rem; font-weight: 700; }
+.disponible { background: #e3edc7; color: #284d30; }
+.panel { padding: 22px; }
+.opcion { display: flex; gap: 8px; align-items: center; margin: 17px 0; }
+button { width: 100%; border: 0; border-radius: 9px; padding: 12px; background: #245640; color: white; font: inherit; font-weight: 700; cursor: pointer; }
+button:hover { background: #193f30; }
+:focus-visible { outline: 3px solid #547944; outline-offset: 2px; }
+#mensaje { color: #245640; font-size: .88rem; margin-bottom: 0; }
+#mensaje:empty { display: none; }
+#mensaje.error { color: #a12424; }
+input[aria-invalid=true] { border-color: #a12424; }
+@media (max-width: 720px) { main { grid-template-columns: 1fr; } }
